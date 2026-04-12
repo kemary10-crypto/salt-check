@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>はじめよう！減塩生活チェック</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="start-screen" class="screen">
+    <h1>はじめよう！減塩生活</h1>
+    <p>あなたの塩分摂取量をチェックします。</p>
+    <button id="start-btn" class="main-btn">チェックを始める</button>
+    <br>
+    <button id="list-btn" class="sub-btn">過去のデータ一覧を見る</button>
+  </div>
+
+  <div id="age-screen" class="screen" style="display: none;">
+    <h2>年代を教えてください</h2>
+    <div class="btn-grid">
+      <button class="age-btn">20代以下</button>
+      <button class="age-btn">30代</button>
+      <button class="age-btn">40代</button>
+      <button class="age-btn">50代</button>
+      <button class="age-btn">60代</button>
+      <button class="age-btn">70代以上</button>
+    </div>
+  </div>
+
+  <div id="gender-screen" class="screen" style="display: none;">
+    <h2>性別を教えてください</h2>
+    <div class="btn-grid">
+      <button class="gender-btn">男性</button>
+      <button class="gender-btn">女性</button>
+      <button class="gender-btn">回答しない</button>
+    </div>
+  </div>
+
+  <div id="question-screen" class="screen" style="display: none;">
+    <p>当てはまるものを1つ選んでください</p>
+    <h2 id="question-text"></h2>
+    <div id="choices"></div>
+  </div>
+
+  <div id="result-screen" class="screen" style="display: none;">
+    <h2>チェック完了！</h2>
+    <div style="background-color: white; padding: 20px; border-radius: 10px; border: 2px solid #4da3ff; margin-bottom: 20px;">
+      <h3 id="score-text"></h3>
+      <p id="result-text" style="font-weight: bold;"></p>
+    </div>
+    <button id="restart-btn" class="main-btn">トップに戻る</button>
+  </div>
+
+  <div id="list-screen" class="screen" style="display: none;">
+    <h2>本日のデータ一覧</h2>
+    <div id="summary-content"></div>
+    <hr style="border: 1px solid #4da3ff; margin: 20px 0;">
+    <h3>詳細データ</h3>
+    <div id="list-content" style="text-align: left; font-size: 18px;"></div>
+    <div style="margin-top: 30px;">
+      <button id="back-btn" class="main-btn">トップに戻る</button>
+      <button id="export-btn" class="sub-btn">データを保存 (JSON)</button>
+    </div>
+  </div>
+
+  <div id="footer">公益社団法人 鳥取県栄養士会</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
